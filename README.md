@@ -12,7 +12,7 @@ app_port: 7860
 
 **One upload. One automatic analysis.** Wildlife AI combines specialized research models with the full native Perch taxonomy, then suggests a species or abstains. Explore potential simultaneous callers and their timeline without choosing a model. Model-specific diagnostics stay in Advanced Analysis.
 
-[**Open the public dashboard**](https://wildlife-ai-audio-lab.vercel.app) · [Watch the recorded demo](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
+[**Open the public dashboard**](https://wildlife.bytarang.me) · [Watch the recorded demo](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
 
 ![Python](https://img.shields.io/badge/Python-3.12-214a38) ![Perch](https://img.shields.io/badge/Perch-V2-49644c) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-CPU-334c44) ![FastAPI](https://img.shields.io/badge/FastAPI-inference-36715f) ![React](https://img.shields.io/badge/React-TypeScript-405a52) ![Docker](https://img.shields.io/badge/Docker-Linux-6a6247)
 

@@ -1,6 +1,6 @@
 # Public dashboard
 
-[Open Wildlife AI Studio](https://wildlife-ai-audio-lab.vercel.app) · [Explore saved results](https://wildlife-ai-audio-lab.vercel.app/?examples=1)
+[Open Wildlife AI Studio](https://wildlife.bytarang.me) · [Explore saved results](https://wildlife.bytarang.me/?examples=1)
 
 The React application, model information and licensed recordings are served as static files by the `wildlife-ai-audio-lab` Vercel project. Uploads and species searches route to the `wildlife-ai-studio` project. FastAPI runs the existing CPU inference code in a container with 2,048 MB of memory. The model files occupy 447.98 MiB. Vercel reported a private 1,482,920,090-byte image with no team shares. The public file server exposes only the frontend directory. The owner’s PC can be offline.
 
@@ -24,6 +24,6 @@ Playback, timeline selection, spectrogram display, JSON and CSV downloads, mobil
 
 Use the same two Hobby projects. From a private checkout with the verified model files, build the frontend with `npm run build -- --mode public`. From the repository root, run `python tools/stage_public_host.py <private-api-directory>`, link that directory to `wildlife-ai-studio`, and deploy it with `vercel deploy --prod`. Keep the build context and container registry private.
 
-For the static host, set `VITE_SAVED_EXAMPLES=1`, build in public mode with a separate Vite output directory, then run `python tools/stage_public_frontend.py <static-directory> https://wildlife-ai-studio.vercel.app`. Link that directory to `wildlife-ai-audio-lab` and deploy. Only the static directory belongs on the frontend host.
+For the static host, set `VITE_SAVED_EXAMPLES=1`, build in public mode with a separate Vite output directory, then run `python tools/stage_public_frontend.py <static-directory> https://wildlife.bytarang.me`. Link that directory to `wildlife-ai-audio-lab` and deploy. Only the static directory belongs on the frontend host.
 
 To take the service offline, remove the two Wildlife AI projects from the Vercel dashboard under **Settings → General → Delete Project**. Deleting a project removes its deployments. The private Git repository and local models are stored separately.
