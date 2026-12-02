@@ -4,11 +4,11 @@ Predict one primary species per focal recording. The fixed author-grouped split 
 
 | Notebook | Evidence from original Colab outputs |
 |---|---|
-| [00_project_setup_eda_and_splits](00_project_setup_eda_and_splits.ipynb) | Dataset exploration, final author groups and MFCC-160 logistic regression. Recorded validation Macro F1 0.2588. |
-| [01_experiment_2_recovery_and_expanded_baselines](01_experiment_2_recovery_and_expanded_baselines.ipynb) | Expanded-320 logistic regression recorded validation Macro F1 0.3040 and accuracy 0.3792. Four long training recordings lacked features. |
-| [02_mfcc_cnn_pilot_and_recovery_audit](02_mfcc_cnn_pilot_and_recovery_audit.ipynb) | Scratch MFCC CNN pilot recorded Macro F1 0.0727 on 849 validation recordings. |
-| [03_perch_checkpoint_audit](03_perch_checkpoint_audit.ipynb) | Checkpoint audit recovered 2,400 training recordings across 52 species. |
-| [04_distillation_work_in_progress](04_distillation_work_in_progress.ipynb) | Later snapshot recovered 3,398 training embeddings and zero validation embeddings. Decoding errors interrupted extraction. Distillation is work in progress. |
+| [00_project_setup_eda_and_splits](../04-tarang-grouped/00-project-setup.ipynb) | Dataset exploration, final author groups and MFCC-160 logistic regression. Recorded validation Macro F1 0.2588. |
+| [01_experiment_2_recovery_and_expanded_baselines](../04-tarang-grouped/wildlife-ai-experiment-2-recovery.ipynb) | Expanded-320 logistic regression recorded validation Macro F1 0.3040 and accuracy 0.3792. Four long training recordings lacked features. |
+| [02_mfcc_cnn_pilot_and_recovery_audit](../04-tarang-grouped/wildlife-ai-project-recovery-audit.ipynb) | Scratch MFCC CNN pilot recorded Macro F1 0.0727 on 849 validation recordings. |
+| [03_perch_checkpoint_audit](../04-tarang-grouped/perch-checkpoint-audit.ipynb) | Checkpoint audit recovered 2,400 training recordings across 52 species. |
+| [04_distillation_work_in_progress](../04-tarang-grouped/wildlife-ai-winning-solution-adaptation.ipynb) | Later snapshot recovered 3,398 training embeddings and zero validation embeddings. Decoding errors interrupted extraction. Distillation is work in progress. |
 
 The public copies omit runtime outputs and interactive metadata. Original runs used Colab, Drive and the BirdCLEF+ 2026 dataset. Restore the original grouped split CSVs and feature paths before running individual sections.
 

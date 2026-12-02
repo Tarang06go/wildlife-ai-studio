@@ -1,0 +1,170 @@
+{
+  "official_pool": {
+    "directory": "/kaggle/input/competitions/birdclef-2026/train_soundscapes",
+    "audio_files": 10658,
+    "labelled_files_excluded": 66,
+    "eligible_unlabelled_files": 10592,
+    "remaining_after_phase5_sample_exclusion": 10400,
+    "sampled_files": 1024,
+    "sampled_windows": 1024,
+    "phase5_sample_files_excluded": 192,
+    "validation_duplicate_groups_excluded": true,
+    "test_audio_used": false
+  },
+  "feature_extraction": {
+    "onnx_providers": [
+      "reused_phase6_t4_cache"
+    ],
+    "perch_views": 2048,
+    "native_species_mapped": 203,
+    "runtime_minutes": 0.9099225523499996
+  },
+  "validation": {
+    "folds": "same GroupKFold(5) split and same fold-local empirical CDF calibration as Phase 3",
+    "windows": 739,
+    "recordings": 66,
+    "classes": 234,
+    "classes_with_positive_and_negative": 75,
+    "locked_focal_audit_read": false,
+    "phase3_saved_calibrated_pooled_auc": 0.8718994828610791,
+    "phase3_mean_fold_raw_auc": 0.8867516797309266
+  },
+  "development": {
+    "fold_rows": [
+      {
+        "fold": 0,
+        "baseline_dev_auc": 0.8183312258762181,
+        "iteration1_dev_auc": 0.7615624385690148,
+        "selected_dev_auc": 0.7615624385690148,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 969,
+        "agreement_positive_labels": 1808,
+        "agreement_classes": 51,
+        "iteration": 1,
+        "attention_best_epoch": 19
+      },
+      {
+        "fold": 1,
+        "baseline_dev_auc": 0.8812214305551426,
+        "iteration1_dev_auc": 0.861454924942337,
+        "selected_dev_auc": 0.861454924942337,
+        "pseudo_weight": 0.2,
+        "pseudo_views": 975,
+        "agreement_positive_labels": 1949,
+        "agreement_classes": 55,
+        "iteration": 1,
+        "attention_best_epoch": 17
+      },
+      {
+        "fold": 2,
+        "baseline_dev_auc": 0.7988969947073412,
+        "iteration1_dev_auc": 0.7305626061552812,
+        "selected_dev_auc": 0.7305626061552812,
+        "pseudo_weight": 0.2,
+        "pseudo_views": 1016,
+        "agreement_positive_labels": 1806,
+        "agreement_classes": 56,
+        "iteration": 1,
+        "attention_best_epoch": 11
+      },
+      {
+        "fold": 3,
+        "baseline_dev_auc": 0.8695722149893352,
+        "iteration1_dev_auc": 0.8014155535124474,
+        "selected_dev_auc": 0.8014155535124474,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 1007,
+        "agreement_positive_labels": 1998,
+        "agreement_classes": 52,
+        "iteration": 1,
+        "attention_best_epoch": 19
+      },
+      {
+        "fold": 4,
+        "baseline_dev_auc": 0.8691129973165513,
+        "iteration1_dev_auc": 0.762949218991891,
+        "selected_dev_auc": 0.762949218991891,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 1027,
+        "agreement_positive_labels": 1962,
+        "agreement_classes": 54,
+        "iteration": 1,
+        "attention_best_epoch": 8
+      }
+    ],
+    "mean_student_minus_teacher_auc": -0.06383802425472337,
+    "iteration2_dev_checks": 0,
+    "iteration2_selected_folds": 0,
+    "next_scale_or_iteration_allowed": false
+  },
+  "pooled_soundscape_macro_auc": {
+    "phase3_champion_calibrated": 0.8718994828610791,
+    "phase3_champion_raw": 0.714980404580902,
+    "phase3_baseline_raw": 0.76493071686819,
+    "phase6_noisy_student_raw": 0.6539086298115522,
+    "phase6_noisy_student_fold_local_calibrated": 0.8434701696486258,
+    "phase6_refit_phase3_teacher_raw": 0.7786342718369532,
+    "phase6_refit_phase3_teacher_calibrated": 0.8788642159093064
+  },
+  "mean_recording_fold_raw_macro_auc": {
+    "phase3_champion": 0.8867516797309266,
+    "phase6_noisy_student": 0.8317923777266467,
+    "phase6_refit_phase3_teacher": 0.885809523990476
+  },
+  "outer_fold_rows": [
+    {
+      "fold": 0,
+      "holdout_recordings": 13,
+      "selected_iteration": 1,
+      "pseudo_weight": 0.05,
+      "dev_auc_gain": -0.05676878730720325,
+      "noisy_student_raw_auc": 0.8299280332920607,
+      "phase3_teacher_raw_auc": 0.8640376085847783,
+      "attention_teacher_epochs": 19
+    },
+    {
+      "fold": 1,
+      "holdout_recordings": 13,
+      "selected_iteration": 1,
+      "pseudo_weight": 0.2,
+      "dev_auc_gain": -0.019766505612805574,
+      "noisy_student_raw_auc": 0.8652668481836507,
+      "phase3_teacher_raw_auc": 0.9255218055614685,
+      "attention_teacher_epochs": 17
+    },
+    {
+      "fold": 2,
+      "holdout_recordings": 14,
+      "selected_iteration": 1,
+      "pseudo_weight": 0.2,
+      "dev_auc_gain": -0.06833438855205998,
+      "noisy_student_raw_auc": 0.8529784058370157,
+      "phase3_teacher_raw_auc": 0.8928678091035999,
+      "attention_teacher_epochs": 11
+    },
+    {
+      "fold": 3,
+      "holdout_recordings": 13,
+      "selected_iteration": 1,
+      "pseudo_weight": 0.05,
+      "dev_auc_gain": -0.06815666147688781,
+      "noisy_student_raw_auc": 0.7759196222415817,
+      "phase3_teacher_raw_auc": 0.843966047860154,
+      "attention_teacher_epochs": 19
+    },
+    {
+      "fold": 4,
+      "holdout_recordings": 13,
+      "selected_iteration": 1,
+      "pseudo_weight": 0.05,
+      "dev_auc_gain": -0.10616377832466029,
+      "noisy_student_raw_auc": 0.8348689790789247,
+      "phase3_teacher_raw_auc": 0.9026543488423788,
+      "attention_teacher_epochs": 8
+    }
+  ],
+  "promote_noisy_student": false,
+  "decision": "promote only if fold-local calibrated pooled AUC and mean outer-fold raw AUC both beat Phase 3 by at least 0.001; otherwise preserve Phase 3.",
+  "runtime_minutes": 3.9322912758833337,
+  "checkpoint_saved": false
+}

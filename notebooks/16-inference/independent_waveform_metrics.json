@@ -1,0 +1,14 @@
+{
+  "n": 320,
+  "recordings": 302,
+  "correct": 232,
+  "accuracy": 0.725,
+  "cached_accuracy_same_sample": 0.725,
+  "cached_top1_agreement": 1.0,
+  "mean_embedding_cosine": 0.9999999778345228,
+  "ci95": [
+    0.67397781528816,
+    0.775
+  ],
+  "seconds": 85.10251633200005
+}

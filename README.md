@@ -88,14 +88,14 @@ flowchart TD
 | Stage | Engineering decision |
 | --- | --- |
 | 160-feature baseline | Summarized 40 MFCCs and their first differences using mean and standard deviation. The extraction notebook records a 35,549 × 160 matrix. The classifier notebook specifies linear SVM and random forest but has no saved execution scores. |
-| 320-feature experiments | Tarang’s Expanded-320 logistic regression recorded **0.3040 validation Macro F1** on the author-grouped focal recordings. [Five notebooks, results and evaluation protocol](notebooks/tarang/README.md). |
+| 320-feature experiments | Tarang’s Expanded-320 logistic regression recorded **0.3040 validation Macro F1** on the author-grouped focal recordings. [Grouped experiment notebooks](notebooks/04-tarang-grouped). |
 | Perch V2 | Reused 1,039 cached feature shards to train lightweight heads. Native Perch predictions mapped to 202 of the 206 focal species. |
 | Neural ensembles | Compared angular-margin and ResMLP-SE heads with probe predictions and native scores. Window and whole-recording aggregation were evaluated separately. |
 | Knowledge distillation | Recovered and fine-tuned a distilled RegNetY student. Development selection assigned it zero blend weight. The independent verification slice contained 266 windows and is a different population from the locked focal audit. |
 | Multi-label soundscapes | Overlapping windows, temporal scoring and classwise calibration supported simultaneous detections. Attention and a later teacher-agreement pseudo-label trial were investigated. The saved Phase 3 soundscape model retained the strongest supported result. |
 | Deployment | A persistent CPU worker serves checked model assets through FastAPI. The React client plays the decoded WAV, displays the spectrogram and exports timestamped scores. Docker keeps the runtime reproducible. |
 
-[Selected experimental evidence](docs/showcase/research.json) · [Inference notebook](notebooks/WildlifeAI.ipynb) · [Kaggle implementation](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-audio-recognition)
+[Selected experimental evidence](docs/showcase/research.json) · [Inference notebook](notebooks/16-inference/release-inference.ipynb) · [Kaggle implementation](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-audio-recognition)
 
 ## Quick start
 
@@ -120,3 +120,40 @@ Tarang and Amisha’s research supplied the trained heads, private Perch feature
 [User guide](docs/usage.md) · [Technical report and metric equations](docs/technical-report.md) · [Viva preparation](docs/viva-guide.md) · [Final release verification](evaluation/release-final/README.md)
 
 [Model manifest](model-manifest.json) · [License notice](docs/Perch-LICENSE.txt) · [Résumé and portfolio copy](docs/portfolio.md)
+
+## Executed notebooks and experiment sources
+
+The numbered directories follow the research stages. Counts indicate cells with retained output. Zero indicates a source export. Private metadata and embedded audio previews were removed.
+
+| Notebook | Cells with saved output |
+|---|---:|
+| [ml_bird_eda](notebooks/01-eda/ml-bird-eda.ipynb) | 26 |
+| [wildlife_ai_phase1_eda](notebooks/01-eda/wildlife-ai-phase1-eda.ipynb) | 19 |
+| [birdclef_2026_audio_preprocessing](notebooks/02-preprocessing/birdclef-2026-audio-preprocessing.ipynb) | 0 |
+| [birdclef_2026_preprocessing_based_on_eda](notebooks/02-preprocessing/birdclef-2026-preprocessing-based-on-eda.ipynb) | 18 |
+| [birdclef_experiment_1_mfcc_traditional_ml](notebooks/03-features/birdclef-experiment-1-mfcc-traditional-ml.ipynb) | 0 |
+| [birdclef_logmel_extraction](notebooks/03-features/birdclef-logmel-extraction.ipynb) | 10 |
+| [birdclef_mfcc_extraction](notebooks/03-features/birdclef-mfcc-extraction.ipynb) | 8 |
+| [00_project_setup](notebooks/04-tarang-grouped/00-project-setup.ipynb) | 110 |
+| [Perch checkpoint audit](notebooks/04-tarang-grouped/perch-checkpoint-audit.ipynb) | 31 |
+| [wildlife_ai_experiment_2_recovery](notebooks/04-tarang-grouped/wildlife-ai-experiment-2-recovery.ipynb) | 64 |
+| [wildlife_ai_project_recovery_audit](notebooks/04-tarang-grouped/wildlife-ai-project-recovery-audit.ipynb) | 20 |
+| [wildlife_ai_winning_solution_adaptation](notebooks/04-tarang-grouped/wildlife-ai-winning-solution-adaptation.ipynb) | 9 |
+| [birdclef-01-perchv2-embedding-extraction](notebooks/05-amisha-perch/birdclef-01-perchv2-embedding-extraction.ipynb) | 32 |
+| [birdclef-02-perchv2-teacher-training](notebooks/06-amisha-teacher/birdclef-02-perchv2-teacher-training.ipynb) | 28 |
+| [data-audit-and-validation-pipeline](notebooks/07-amisha-validation/data-audit-and-validation-pipeline.ipynb) | 27 |
+| [birdclef-experiment-02-resmlp-se](notebooks/08-amisha-ensemble/birdclef-experiment-02-resmlp-se.ipynb) | 54 |
+| [birdclef-2026-winner-approach-reproduction](notebooks/09-amisha-regnety/birdclef-2026-winner-approach-reproduction.ipynb) | 26 |
+| [research](notebooks/10-research/research.ipynb) | 0 |
+| [wildlifeai-v3-autonomous-optimization](notebooks/10-research/wildlifeai-v3-autonomous-optimization.ipynb) | 0 |
+| [wildlifeai-v3-phase2](notebooks/11-phase2/wildlifeai-v3-phase2.ipynb) | 0 |
+| [wildlifeai-v3-phase-3-hard-negatives-prototypes](notebooks/12-phase3/wildlifeai-v3-phase-3-hard-negatives-prototypes.ipynb) | 0 |
+| [wildlifeai-v3-phase-3-sed-recovery](notebooks/12-phase3/wildlifeai-v3-phase-3-sed-recovery.ipynb) | 0 |
+| [wildlifeai-v3-phase-4-genus-calibration](notebooks/13-phase4/wildlifeai-v3-phase-4-genus-calibration.ipynb) | 0 |
+| [wildlifeai-v3-phase-5-soundscape-expansion](notebooks/14-phase5/wildlifeai-v3-phase-5-soundscape-expansion.ipynb) | 0 |
+| [wildlifeai-v3-phase-6-scaled-noisy-student](notebooks/15-phase6/wildlifeai-v3-phase-6-scaled-noisy-student.ipynb) | 0 |
+| [wildlifeai-college-audio-recognition](notebooks/16-inference/wildlifeai-college-audio-recognition.ipynb) | 2 |
+
+Tarang’s grouped baseline reached 0.3040 validation Macro F1. Amisha’s ArcFace and ResMLP ensemble reached 0.6954 across 194 validation-supported classes on a different split. Phase 6 scored 0.84347 pooled calibrated soundscape Macro AUC against 0.87190 for Phase 3. The noisy student was declined. [Original Phase 6 results](notebooks/15-phase6/phase6_final_metrics.json).
+
+[Release inference notebook](notebooks/16-inference/release-inference.ipynb) accepts an uploaded recording. The [independent waveform evaluation](notebooks/16-inference/independent_waveform_metrics.json) recorded 232 correct predictions in 320 examples from 302 recordings. A separate executed final-evaluation notebook was not located.
