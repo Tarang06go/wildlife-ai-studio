@@ -88,7 +88,7 @@ flowchart TD
 | Stage | Engineering decision |
 | --- | --- |
 | 160-feature baseline | Summarized 40 MFCCs and their first differences using mean and standard deviation. The extraction notebook records a 35,549 × 160 matrix. The classifier notebook specifies linear SVM and random forest but has no saved execution scores. |
-| 320-feature experiments | The project also explored a wider handcrafted representation. The retained Stage 1 notebooks verify the 160-feature pipeline. No comparable preserved 320-feature score was available for this release. |
+| 320-feature experiments | Tarang’s Expanded-320 logistic regression recorded **0.3040 validation Macro F1** on the author-grouped focal recordings. [Five notebooks, results and evaluation protocol](notebooks/tarang/README.md). |
 | Perch V2 | Reused 1,039 cached feature shards to train lightweight heads. Native Perch predictions mapped to 202 of the 206 focal species. |
 | Neural ensembles | Compared angular-margin and ResMLP-SE heads with probe predictions and native scores. Window and whole-recording aggregation were evaluated separately. |
 | Knowledge distillation | Recovered and fine-tuned a distilled RegNetY student. Development selection assigned it zero blend weight. The independent verification slice contained 266 windows and is a different population from the locked focal audit. |
