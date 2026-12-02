@@ -1,0 +1,19 @@
+{
+  "preserved": {
+    "locked_duplicate_clean_independent_window_accuracy": 0.7605405742043968,
+    "locked_clean_windows": 32114,
+    "locked_clean_recordings": 4269,
+    "locked_clean_recording_aware_accuracy": 0.9315251915052625,
+    "locked_clean_recording_level_accuracy": 0.9105176856406653,
+    "historical_recording_aware_accuracy_user_supplied": 0.9049,
+    "historical_soundscape_mean_fold_macro_auc": 0.8836965729229206,
+    "historical_soundscape_pooled_macro_auc": 0.76493071686819
+  },
+  "soundscape": "soundscape_temporal_metrics.json",
+  "regnet": "regnety_hybrid_metrics.json",
+  "noisy_student": {
+    "unlabeled_training_sources": [],
+    "result": "skipped_no_safe_unlabeled_pool"
+  },
+  "elapsed_minutes": 7.496182616433333
+}

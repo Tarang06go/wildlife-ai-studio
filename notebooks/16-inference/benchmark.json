@@ -1,0 +1,9 @@
+{
+  "regnet_auc": 0.7526669836800847,
+  "champion_same_classes": 0.9078755114104465,
+  "shared_evaluable": 47,
+  "enabled_alert_classes": 15,
+  "specialist_classes": 42,
+  "specialist_before": 0.8417124417346735,
+  "specialist_after": 0.8433031893591945
+}

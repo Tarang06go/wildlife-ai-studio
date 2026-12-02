@@ -1,0 +1,91 @@
+{
+  "dev": {
+    "baseline": {
+      "accuracy": 0.7413024783050582,
+      "macro_f1": 0.5868738085404639,
+      "top3": 0.8202642482995857,
+      "rare_class_macro_recall": 0.22028874394187023,
+      "windows": 12791,
+      "recordings": 1707
+    },
+    "best_dev_candidate": {
+      "genus_mass_weight": 0.25,
+      "specialist_weight": 0.2,
+      "rare_bias_weight": 0.3,
+      "accuracy": 0.7441951372058478,
+      "macro_f1": 0.5897167721221599,
+      "top3": 0.8182315690720038,
+      "rare_class_macro_recall": 0.21788255263852518,
+      "windows": 12791,
+      "recordings": 1707
+    },
+    "selected_for_locked_audit": {
+      "genus_mass_weight": 0.25,
+      "specialist_weight": 0.2,
+      "rare_bias_weight": 0.3
+    },
+    "dev_improved": true,
+    "specialist_genera_fit": [
+      "Turdus",
+      "Nyctibius",
+      "Elaenia",
+      "Leptotila",
+      "Ara",
+      "Thamnophilus",
+      "Cyanocorax",
+      "Thraupis"
+    ],
+    "specialist_count": 8,
+    "genus_count": 157,
+    "class_count": 206,
+    "development_method": "all selection uses out-of-sample Phase 1 focal predictions; recording groups shared with the locked audit were removed; score-calibration fit and selection groups are disjoint",
+    "weights_grid_evaluated": 64
+  },
+  "locked": {
+    "baseline": {
+      "accuracy": 0.7605405742043968,
+      "macro_f1": 0.6453138837940846,
+      "top3": 0.8275207074796039,
+      "rare_class_macro_recall": 0.3398530808042371,
+      "windows": 32114,
+      "recordings": 4269
+    },
+    "candidate": {
+      "accuracy": 0.757831475368998,
+      "macro_f1": 0.6418500186229407,
+      "top3": 0.824188827302734,
+      "rare_class_macro_recall": 0.3273793232404396,
+      "windows": 32114,
+      "recordings": 4269
+    },
+    "promote": false,
+    "independent_windows": 32114,
+    "recordings": 4269,
+    "evaluation": "duplicate-cleaned held-out audit; one scoring pass after development selection"
+  },
+  "soundscape": {
+    "pooled_raw_macro_auc": 0.714980404580902,
+    "pooled_calibrated_macro_auc": 0.8718994828610791,
+    "baseline_raw_macro_auc": 0.76493071686819,
+    "classes": 234,
+    "classes_with_both_outcomes": 75,
+    "native_mapped_classes": 203,
+    "unmapped_classes": 31,
+    "model_forward_smoke": "passed",
+    "calibration_reference_recordings": 14
+  },
+  "audio_smoke": {
+    "status": "passed",
+    "input": "1161364/iNat1216197.ogg",
+    "class_count": 206,
+    "scope": "inference smoke only; excluded from accuracy"
+  },
+  "noisy_student": {
+    "eligible_unlabeled_training_sources": [],
+    "eligible_audio_count": 0,
+    "test_soundscape_audio_count_excluded": 0,
+    "noisy_student_trained": false
+  },
+  "promoted": false,
+  "runtime_minutes": 3.3957653950166664
+}

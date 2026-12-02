@@ -157,3 +157,20 @@ The numbered directories follow the research stages. Counts indicate cells with 
 Tarang’s grouped baseline reached 0.3040 validation Macro F1. Amisha’s ArcFace and ResMLP ensemble reached 0.6954 across 194 validation-supported classes on a different split. Phase 6 scored 0.84347 pooled calibrated soundscape Macro AUC against 0.87190 for Phase 3. The noisy student was declined. [Original Phase 6 results](notebooks/15-phase6/phase6_final_metrics.json).
 
 [Release inference notebook](notebooks/16-inference/release-inference.ipynb) accepts an uploaded recording. The [independent waveform evaluation](notebooks/16-inference/independent_waveform_metrics.json) recorded 232 correct predictions in 320 examples from 302 recordings. A separate executed final-evaluation notebook was not located.
+
+## Kaggle version history and saved results
+
+The Kaggle API returned 23 versioned sources across eight notebooks. All 23 had zero cells with embedded output. The parent optimization run (v1–v5) also listed a virtual source file in v5 containing plain code. The following JSON files were downloaded from the indicated Kaggle runs.
+
+| Kaggle notebook | Source versions checked | Downloaded output |
+|---|---|---|
+| [wildlifeai-college-research-system](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-research-system) | v1–v2 | [benchmark](notebooks/16-inference/benchmark.json) (v2) |
+| [wildlifeai-v3-phase-2-winner-extensions](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-2-winner-extensions) | v1–v4 | [phase2_final_metrics](notebooks/11-phase2/phase2_final_metrics.json) (v4) |
+| [wildlifeai-v3-phase-3-hard-negatives-prototypes](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-3-hard-negatives-prototypes) | v1–v1 | [phase3_independent_metrics](notebooks/12-phase3/phase3_independent_metrics.json) (v1) |
+| [wildlifeai-v3-phase-3-sed-recovery](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-3-sed-recovery) | v1–v5 | [phase3_final_metrics](notebooks/12-phase3/phase3_final_metrics.json) (v5) |
+| [wildlifeai-v3-phase-4-genus-error-analysis](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-4-genus-error-analysis) | v1–v1 | [phase4_final_metrics](notebooks/13-phase4/phase4_final_metrics.json) (v1) |
+| [wildlifeai-v3-phase-4-genus-error-analysis](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-4-genus-error-analysis) | v1–v1 | [phase4_locked_metrics](notebooks/13-phase4/phase4_locked_metrics.json) (v1) |
+| [wildlifeai-v3-phase-5-soundscape-expansion](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-5-soundscape-expansion) | v1–v3 | [phase5_final_metrics](notebooks/14-phase5/phase5_final_metrics.json) (v3) |
+| [wildlifeai-v3-phase-6-scaled-noisy-student](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-v3-phase-6-scaled-noisy-student) | v1–v2 | [phase6_final_metrics](notebooks/15-phase6/phase6_final_metrics.json) (v2) |
+
+The final research benchmark compares RegNetY (0.75267 AUC) with the champion (0.90788 AUC) on 47 shared evaluable classes. This comparison uses a different evaluation protocol from the independent waveform accuracy audit above.

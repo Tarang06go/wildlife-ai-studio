@@ -1,0 +1,276 @@
+{
+  "source": {
+    "phase2_features": "/kaggle/input/notebooks/tarang02agrawal/wildlifeai-v3-phase-2-winner-extensions/WildlifeAI_V3_phase2/soundscape_temporal_features.npz",
+    "phase3_oof": "/kaggle/input/notebooks/tarang02agrawal/wildlifeai-v3-phase-3-sed-recovery/WildlifeAI_V3_phase3_sed/soundscape_phase3_oof.npz",
+    "windows": 739,
+    "recordings": 66,
+    "classes": 234,
+    "classes_with_positive_and_negative": 75
+  },
+  "official_train_soundscape_inventory": {
+    "official_train_soundscapes_directory": "/kaggle/input/competitions/birdclef-2026/train_soundscapes",
+    "directory_exists": true,
+    "audio_file_count": 10658,
+    "extensions": {
+      ".ogg": 10658
+    },
+    "soundscape_csv_audit": [
+      {
+        "file": "train_soundscapes_labels.csv",
+        "rows_read": 1478,
+        "columns": [
+          "filename",
+          "start",
+          "end",
+          "primary_label"
+        ],
+        "label_columns": [
+          "primary_label"
+        ],
+        "matched_soundscape_files": 66
+      }
+    ],
+    "files_matched_to_explicit_soundscape_labels": 66,
+    "eligible_unlabelled_training_files": 10592,
+    "test_soundscapes_used_for_training": false,
+    "examples": [
+      "BC2026_Train_0067_S04_20240810_000000.ogg",
+      "BC2026_Train_0068_S04_20240810_000000.ogg",
+      "BC2026_Train_0069_S04_20240810_000000.ogg",
+      "BC2026_Train_0070_S04_20240810_080005.ogg",
+      "BC2026_Train_0071_S04_20240810_080005.ogg",
+      "BC2026_Train_0072_S04_20240810_080005.ogg",
+      "BC2026_Train_0073_S04_20240810_080005.ogg",
+      "BC2026_Train_0074_S04_20240810_080005.ogg"
+    ]
+  },
+  "labeled_soundscape_injection": {
+    "status": "reused from Phase 3 and not retrained",
+    "implementation": "existing LSS Perch features used as separate weak-label samples, target mass normalized to 0.5, two LSS examples injected every 16 focal batches; Phase 3 candidate remained non-promoted"
+  },
+  "pooled_soundscape_macro_auc": {
+    "baseline_raw": 0.76493071686819,
+    "phase3_raw_champion": 0.714980404580902,
+    "phase3_calibrated_saved": 0.8718994828610791,
+    "baseline_nested_calibrated": 0.7324394889607149,
+    "phase3_nested_calibrated": 0.6932896323912382,
+    "rank_fusion_raw": 0.7526745090433626,
+    "rank_fusion_nested_calibrated": 0.7436996011662143,
+    "attention_sed_raw": 0.7110493911964991,
+    "attention_sed_nested_calibrated": 0.7768034506805704,
+    "noisy_student_raw": 0.7019364324389542,
+    "noisy_student_nested_calibrated": 0.8324981148597832
+  },
+  "mean_fold_soundscape_macro_auc": {
+    "rank_fusion": 0.8876265348024781,
+    "attention_sed": 0.8528172629067556,
+    "noisy_student": 0.8247388722297874
+  },
+  "rank_fusion_folds": [
+    {
+      "fold": 0,
+      "fit_recordings": 39,
+      "dev_recordings": 14,
+      "holdout_recordings": 13,
+      "selected_baseline_rank_weight": 0.5,
+      "dev_macro_auc": 0.8066698957299516,
+      "holdout_macro_auc": 0.861460234264708
+    },
+    {
+      "fold": 1,
+      "fit_recordings": 39,
+      "dev_recordings": 14,
+      "holdout_recordings": 13,
+      "selected_baseline_rank_weight": 0.75,
+      "dev_macro_auc": 0.8513321556680062,
+      "holdout_macro_auc": 0.9232253650695859
+    },
+    {
+      "fold": 2,
+      "fit_recordings": 39,
+      "dev_recordings": 13,
+      "holdout_recordings": 14,
+      "selected_baseline_rank_weight": 0.5,
+      "dev_macro_auc": 0.8146185802140823,
+      "holdout_macro_auc": 0.8983704806964753
+    },
+    {
+      "fold": 3,
+      "fit_recordings": 39,
+      "dev_recordings": 14,
+      "holdout_recordings": 13,
+      "selected_baseline_rank_weight": 0.75,
+      "dev_macro_auc": 0.8367798734808376,
+      "holdout_macro_auc": 0.845088814139163
+    },
+    {
+      "fold": 4,
+      "fit_recordings": 39,
+      "dev_recordings": 14,
+      "holdout_recordings": 13,
+      "selected_baseline_rank_weight": 0.5,
+      "dev_macro_auc": 0.8862057335384502,
+      "holdout_macro_auc": 0.9099877798424583
+    }
+  ],
+  "attention_sed_folds": [
+    {
+      "fold": 0,
+      "train_recordings": 41,
+      "dev_recordings": 12,
+      "holdout_recordings": 13,
+      "best_epoch": 13,
+      "inner_dev_macro_auc": 0.871272038481483,
+      "holdout_macro_auc": 0.8887753882491454
+    },
+    {
+      "fold": 1,
+      "train_recordings": 41,
+      "dev_recordings": 12,
+      "holdout_recordings": 13,
+      "best_epoch": 15,
+      "inner_dev_macro_auc": 0.8412919389173944,
+      "holdout_macro_auc": 0.8784482676133871
+    },
+    {
+      "fold": 2,
+      "train_recordings": 40,
+      "dev_recordings": 12,
+      "holdout_recordings": 14,
+      "best_epoch": 18,
+      "inner_dev_macro_auc": 0.8017360822420126,
+      "holdout_macro_auc": 0.8558485825908654
+    },
+    {
+      "fold": 3,
+      "train_recordings": 41,
+      "dev_recordings": 12,
+      "holdout_recordings": 13,
+      "best_epoch": 11,
+      "inner_dev_macro_auc": 0.744720400589476,
+      "holdout_macro_auc": 0.8103822928865206
+    },
+    {
+      "fold": 4,
+      "train_recordings": 41,
+      "dev_recordings": 12,
+      "holdout_recordings": 13,
+      "best_epoch": 14,
+      "inner_dev_macro_auc": 0.8441631717475172,
+      "holdout_macro_auc": 0.8306317831938601
+    }
+  ],
+  "attention_architecture": "two-view 96-unit gated attention MIL; recording-grouped 5-fold OOF; early stopping on inner dev groups only; targets are recording-level weak labels",
+  "noisy_student": {
+    "extraction": {
+      "status": "ok",
+      "eligible_files": 10592,
+      "audio_files_sampled": 192,
+      "five_second_windows": 192,
+      "perch_views": 384,
+      "sample_cap": 192,
+      "source": "official competitions/birdclef-2026/train_soundscapes only",
+      "runtime_minutes": 4.612424314200001
+    },
+    "iteration1_folds": [
+      {
+        "fold": 0,
+        "selected_iteration": 1,
+        "pseudo_weight": 0.4,
+        "inner_dev_auc": 0.7308770824184841,
+        "baseline_holdout_auc": 0.8625763948618606,
+        "student_holdout_auc": 0.8178430536708123,
+        "holdout_recordings": 13
+      },
+      {
+        "fold": 1,
+        "selected_iteration": 1,
+        "pseudo_weight": 0.4,
+        "inner_dev_auc": 0.7288058413992863,
+        "baseline_holdout_auc": 0.9257410374428756,
+        "student_holdout_auc": 0.8510392378997357,
+        "holdout_recordings": 13
+      },
+      {
+        "fold": 2,
+        "selected_iteration": 1,
+        "pseudo_weight": 0.1,
+        "inner_dev_auc": 0.888608768001772,
+        "baseline_holdout_auc": 0.893810707818994,
+        "student_holdout_auc": 0.8524011642023526,
+        "holdout_recordings": 14
+      },
+      {
+        "fold": 3,
+        "selected_iteration": 1,
+        "pseudo_weight": 0.1,
+        "inner_dev_auc": 0.7714868817502627,
+        "baseline_holdout_auc": 0.8445088086053161,
+        "student_holdout_auc": 0.7753275678164203,
+        "holdout_recordings": 13
+      },
+      {
+        "fold": 4,
+        "selected_iteration": 2,
+        "pseudo_weight": 0.1,
+        "inner_dev_auc": 0.7487161965427723,
+        "baseline_holdout_auc": 0.9071214499255864,
+        "student_holdout_auc": 0.8270833375596157,
+        "holdout_recordings": 13
+      }
+    ],
+    "inner_development": [
+      {
+        "fold": 0,
+        "baseline_dev_auc": 0.7324653064238048,
+        "iteration1_dev_auc": 0.7308770824184841,
+        "chosen_dev_auc": 0.7308770824184841,
+        "pseudo_weight": 0.4,
+        "selected_iteration": 1
+      },
+      {
+        "fold": 1,
+        "baseline_dev_auc": 0.7209783997234935,
+        "iteration1_dev_auc": 0.7288058413992863,
+        "chosen_dev_auc": 0.7288058413992863,
+        "pseudo_weight": 0.4,
+        "selected_iteration": 1
+      },
+      {
+        "fold": 2,
+        "baseline_dev_auc": 0.8919515496593117,
+        "iteration1_dev_auc": 0.888608768001772,
+        "chosen_dev_auc": 0.888608768001772,
+        "pseudo_weight": 0.1,
+        "selected_iteration": 1
+      },
+      {
+        "fold": 3,
+        "baseline_dev_auc": 0.7707772723659919,
+        "iteration1_dev_auc": 0.7714868817502627,
+        "chosen_dev_auc": 0.7714868817502627,
+        "pseudo_weight": 0.1,
+        "selected_iteration": 1
+      },
+      {
+        "fold": 4,
+        "baseline_dev_auc": 0.7434909940931753,
+        "iteration1_dev_auc": 0.7482278015308018,
+        "chosen_dev_auc": 0.7487161965427723,
+        "pseudo_weight": 0.1,
+        "selected_iteration": 2
+      }
+    ],
+    "second_iteration_checks": 3,
+    "trained": true,
+    "eligible_data_used": "official train_soundscapes only; test_soundscapes excluded",
+    "pseudo_target": "soft clipped Ridge outputs with per-view total label mass capped at 0.75; one Gaussian feature-noise view; pseudo sample weight selected from {0.1,0.25,0.4} on inner dev recordings"
+  },
+  "selection_protocol": "All model/weight choices use inner development recordings within GroupKFold outer folds. Each outer recording group is scored once. Locked independent focal audit was not read or used for selection.",
+  "promotions": {
+    "rank_fusion": true,
+    "attention_sed": true,
+    "noisy_student": true
+  },
+  "runtime_minutes": 4.804736625800001
+}

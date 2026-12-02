@@ -1,0 +1,121 @@
+{
+  "source_temporal_features": "/kaggle/input/notebooks/tarang02agrawal/wildlifeai-v3-phase-2-winner-extensions/WildlifeAI_V3_phase2/soundscape_temporal_features.npz",
+  "source_baseline_oof": "/kaggle/input/notebooks/tarang02agrawal/wildlifeai-v3-autonomous-optimization/five_second/soundscape_oof.npz",
+  "pooled_baseline_raw_macro_auc": 0.76493071686819,
+  "pooled_baseline_calibrated_macro_auc": 0.7409591269664901,
+  "pooled_temporal_raw_macro_auc": 0.714980404580902,
+  "pooled_temporal_calibrated_macro_auc": 0.8718994828610791,
+  "mean_fold_baseline_raw_macro_auc": 0.8836965729229206,
+  "mean_fold_temporal_raw_macro_auc": 0.8867516797309266,
+  "mean_fold_temporal_calibrated_macro_auc": 0.8715335458880986,
+  "folds": [
+    {
+      "fold": 0,
+      "holdout_recordings": 13,
+      "new_raw_macro_auc": 0.8625763948618606,
+      "new_calibrated_macro_auc": 0.8207850221229286,
+      "previous_raw_macro_auc": 0.8552488881363995,
+      "previous_calibrated_macro_auc": 0.8532383712357499,
+      "pool": "max",
+      "native_weight": 0.5,
+      "temporal_smoothing": true
+    },
+    {
+      "fold": 1,
+      "holdout_recordings": 13,
+      "new_raw_macro_auc": 0.9257410374428756,
+      "new_calibrated_macro_auc": 0.9210411917374862,
+      "previous_raw_macro_auc": 0.9197742387550853,
+      "previous_calibrated_macro_auc": 0.9120323764746523,
+      "pool": "max",
+      "native_weight": 0.25,
+      "temporal_smoothing": true
+    },
+    {
+      "fold": 2,
+      "holdout_recordings": 14,
+      "new_raw_macro_auc": 0.893810707818994,
+      "new_calibrated_macro_auc": 0.8839709648941718,
+      "previous_raw_macro_auc": 0.8987422538320007,
+      "previous_calibrated_macro_auc": 0.8945195087273345,
+      "pool": "max",
+      "native_weight": 0.5,
+      "temporal_smoothing": true
+    },
+    {
+      "fold": 3,
+      "holdout_recordings": 13,
+      "new_raw_macro_auc": 0.8445088086053161,
+      "new_calibrated_macro_auc": 0.8275904330084439,
+      "previous_raw_macro_auc": 0.8423268263073819,
+      "previous_calibrated_macro_auc": 0.8399604760291588,
+      "pool": "max",
+      "native_weight": 0.25,
+      "temporal_smoothing": true
+    },
+    {
+      "fold": 4,
+      "holdout_recordings": 13,
+      "new_raw_macro_auc": 0.9071214499255864,
+      "new_calibrated_macro_auc": 0.9042801176774624,
+      "previous_raw_macro_auc": 0.902390657583735,
+      "previous_calibrated_macro_auc": 0.8168553921795335,
+      "pool": "max",
+      "native_weight": 0.25,
+      "temporal_smoothing": false
+    }
+  ],
+  "windows": 739,
+  "recordings": 66,
+  "classes": 234,
+  "mapped_native_classes": 203,
+  "calibration": "per-class empirical score CDF learned from inner development recordings only; each outer fold scored once; no outer-fold labels used for calibration/model selection",
+  "production": {
+    "pool": "max",
+    "native_weight": 0.5,
+    "smoothing": true,
+    "fit_recordings": 52,
+    "score_reference_recordings": 14
+  },
+  "pooled_raw_gain_vs_baseline": -0.04995031228728808,
+  "pooled_calibrated_gain_vs_baseline_calibrated": 0.13094035589458897,
+  "promote_over_previous_pooled_raw": false,
+  "promote_over_previous_pooled_calibrated": true,
+  "temporal_localization_note": "Window-level pooled macro ROC-AUC is measured against recording-level weak labels; 2.5-second segment outputs are an inference resolution, not separately verified event timestamps.",
+  "noisy_student_pool_audit": [
+    {
+      "path": "/kaggle/input/competitions/birdclef-2026/test_soundscapes",
+      "files": 0,
+      "eligible": false
+    }
+  ],
+  "noisy_student_trained": false,
+  "fresh_audio_inference_smoke": {
+    "status": "passed",
+    "input_file": "1161364/iNat1216197.ogg",
+    "start_seconds": 0.0,
+    "class_count": 206,
+    "top_class": "1161364",
+    "confidence": 0.5992307066917419,
+    "scope": "pipeline smoke only; excluded from all accuracy metrics"
+  },
+  "preserved_locked_focal_metrics": {
+    "independent_window_accuracy": 0.7605405742043968,
+    "recording_aware_accuracy": 0.9315251915052625,
+    "recording_level_accuracy": 0.9105176856406653,
+    "windows": 32114,
+    "recordings": 4269,
+    "duplicate_cleaned": true,
+    "selection_or_tuning_on_this_set": false,
+    "historical_recording_aware_accuracy": 0.9049
+  },
+  "nonpromoted_focal_trial": {
+    "accuracy": 0.7480226692408295,
+    "baseline_accuracy": 0.7605405742043968,
+    "recording_aware_accuracy": 0.9163293267733699,
+    "baseline_recording_aware_accuracy": 0.9315251915052625,
+    "promoted": false,
+    "audio_waveform_mixup_pairs": 102
+  },
+  "runtime_minutes": 1.6696613538333338
+}

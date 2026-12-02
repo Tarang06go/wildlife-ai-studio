@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "accuracy": 0.7605405742043968,
+    "macro_f1": 0.6453138837940846,
+    "top3": 0.8275207074796039,
+    "rare_class_macro_recall": 0.3398530808042371,
+    "windows": 32114,
+    "recordings": 4269
+  },
+  "candidate": {
+    "accuracy": 0.757831475368998,
+    "macro_f1": 0.6418500186229407,
+    "top3": 0.824188827302734,
+    "rare_class_macro_recall": 0.3273793232404396,
+    "windows": 32114,
+    "recordings": 4269
+  },
+  "promote": false,
+  "independent_windows": 32114,
+  "recordings": 4269,
+  "evaluation": "duplicate-cleaned held-out audit; one scoring pass after development selection"
+}

@@ -1,0 +1,49 @@
+{
+  "baseline_independent_window_accuracy": 0.7605405742043968,
+  "candidate_independent_window_accuracy": 0.7480226692408295,
+  "baseline_macro_f1": 0.6453138837940846,
+  "candidate_macro_f1": 0.6351177304297787,
+  "baseline_top3": 0.8275207074796039,
+  "candidate_top3": 0.819268854705113,
+  "baseline_recording_aware_accuracy": 0.9315251915052625,
+  "candidate_recording_aware_accuracy": 0.9163293267733699,
+  "baseline_recording_level_accuracy": 0.9105176856406653,
+  "candidate_recording_level_accuracy": 0.8992738346216913,
+  "windows": 32114,
+  "recordings": 4269,
+  "development_accuracy": 0.733002163776552,
+  "ensemble_weights": {
+    "baseline_head": 0.0,
+    "hard_negative_mixup_lss_head": 0.25,
+    "three_prototype_head": 0.75
+  },
+  "audio_mixup": {
+    "status": "ok",
+    "audio_waveform_pairs": 102,
+    "lambda": "Beta(0.4,0.4)",
+    "teacher": "Perch V2 ONNX embedding and mapped native logits"
+  },
+  "soundscape_augmentation": {
+    "status": "failed",
+    "reason": "ValueError('could not broadcast input array from shape (739,) into shape (0,)')"
+  },
+  "hard_negative_epochs": [
+    {
+      "epoch": 1,
+      "loss": 1.0682986383219713,
+      "dev_accuracy": 0.7284917563160942
+    },
+    {
+      "epoch": 2,
+      "loss": 0.9968898687653869,
+      "dev_accuracy": 0.7289488922073568
+    },
+    {
+      "epoch": 3,
+      "loss": 0.952278767150777,
+      "dev_accuracy": 0.7271813000944748
+    }
+  ],
+  "promote_candidate": false,
+  "selection": "development recordings only; locked evaluation used once"
+}
